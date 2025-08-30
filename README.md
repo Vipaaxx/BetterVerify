@@ -21,3 +21,5 @@ If something goes wrong, please let me know!
 # Want a custom bot? DM me on discord, or contact me trough email:
   Discord: `vipaaxx`
   email: `contact@vipaaxx.tech`
+
+# Please check my website: https://vipaaxx.tech
